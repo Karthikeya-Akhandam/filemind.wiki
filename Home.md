@@ -16,9 +16,13 @@ FileMind is a powerful command-line tool that scans your local files, understand
 
 ## Installation
 
-### Recommended (Linux & macOS)
+### Recommended: Download from the Website
 
-For Linux and macOS, you can install FileMind with a single command using `curl`. This will download the latest pre-built binary and place it in your system path.
+The easiest way to get FileMind is from the [FileMind website](https://karthikeya-akhandam.github.io/filemind/). The site offers pre-built binaries for all platforms with a version selection dropdown, so you can download the latest release or any previous version.
+
+### Linux & macOS
+
+You can also install FileMind with a single command using `curl`. This will download the latest pre-built binary and place it in your system path.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Karthikeya-Akhandam/filemind/main/install.sh | sh
@@ -28,9 +32,7 @@ After installation, you may need to open a new terminal for the `filemind` comma
 
 ### Windows
 
-For Windows, download the `filemind-windows-amd64.exe` file directly from the [latest release page](https://github.com/Karthikeya-Akhandam/filemind/releases/latest).
-
-You can rename it to `filemind.exe` and place it in a directory that is part of your system's `PATH` for easier access.
+Alternatively, download the `.exe` file directly from the [latest release page](https://github.com/Karthikeya-Akhandam/filemind/releases/latest). Rename it to `filemind.exe` and place it in a directory that is part of your system's `PATH` for easier access.
 
 ### For Python Developers (pip)
 
