@@ -1,4 +1,0 @@
-- [**Home**](Home)
-- [Technical Architecture](Technical-Architecture)
-- [Development Setup](Development-Setup)
-- [Release Process](Release-Process)
